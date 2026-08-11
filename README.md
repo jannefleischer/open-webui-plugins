@@ -18,6 +18,7 @@ Each plugin lives in its own folder with a README explaining what it does, what 
 | [MCP App Bridge](mcp-app-bridge/) | Renders MCP Apps (SEP-1865) as Rich UI embeds. Connects to MCP servers, calls tools with `ui://` resources, injects server-declared CSP, and renders the HTML inline — no middleware changes needed. | Tool |
 | [Vision Bridge](vision-bridge/) | Give a **text-only model** the ability to work with images, no core changes. A filter strips each image from the request down to a file-id marker (so the model never 404s on it) and leaves the image in the chat; a tool lets the model call `analyze_image(file_id, query)` on demand to send it to a separate vision model, re-queryable with new questions any time. | Filter + Tool |
 | [Inline Visualizer](inline-visualizer/) | 🗄️ **LEGACY (v1)** 🗄️ Interactive HTML/SVG visualizations inline in chat. Full design system with theme-aware colors, SVG utilities, Chart.js/D3 support, and a sendPrompt bridge for conversational drill-down. | Tool + Skill |
+| [Taiga Funding Call Radar Importer](taiga-import/) | Turns "Funding Call Radar" mail bullet points into User Stories on a Taiga Kanban board — idempotent, dry-run first, urgent deadlines auto-routed to an escalation column. Ported from a Claude Code Skill (Bash script → Tool functions, no shell access needed). | Tool + Skill |
 
 ---
 
